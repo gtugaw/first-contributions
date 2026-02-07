@@ -30,6 +30,7 @@
 - [kikumiyako](https://github.com/kikumiyako)
 - [paul kiprop] (https://github.com/youngKip)
 - [Connor Sullivan](https://github.com/connorssullivan)
+- [Genesis Tugawin](https://github.com/gtugaw)
 - [Gabriel Costa](https://github.com/gabriel-oxx)
 - [Yenuganti Rahul](https://github.com/yenugantirahul)
 - [Naw](https://github.com/nawni1491)
